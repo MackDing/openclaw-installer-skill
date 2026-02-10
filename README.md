@@ -1,8 +1,20 @@
 # OpenClaw Robust Source Installer (源码构建工具)
 
+**Skill 名称**: `openclaw-source-builder`
+
 这是一个专为 **AI IDE (Cursor, Windsurf, Trae)** 设计的自动化 Skill，用于从源码构建和部署 OpenClaw。
 
 它集成了网络检测、环境预检、依赖安装 (`pnpm`) 和构建流程 (`build`)，旨在解决国内开发环境中常见的网络和依赖问题。
+
+---
+
+## 🚀 一句话开始 (Quick Start)
+
+如果你正在使用 **Cursor、Trae 或 Windsurf**，直接复制下面这句话发给 AI：
+
+> **"Use the openclaw-source-builder skill to install OpenClaw. My network proxy is ready."**
+
+AI 会自动找到本仓库，读取 `SKILL.md`，并执行安装脚本。
 
 ---
 
@@ -46,11 +58,19 @@ OpenClaw 通过 Telegram 机器人与你进行交互，你需要提前获取以�
 
 ### 方式 A：通过 AI IDE 自动安装 (推荐)
 
-如果你正在使用 Cursor、Trae 或 Windsurf，请将本仓库链接发给 AI，并输入：
+如果你正在使用 Cursor、Trae 或 Windsurf，直接复制下面这句话发给 AI：
 
-> "Use the openclaw-source-builder skill to install OpenClaw. My network proxy is ready."
+> **"Use the openclaw-source-builder skill to install OpenClaw. My network proxy is ready."**
 
-*AI 会自动读取仓库中的 `SKILL.md` 并执行安装脚本。*
+AI 会自动：
+1. 读取本仓库的 `SKILL.md`
+2. 执行安装脚本 `scripts/setup.sh`
+3. 引导你完成配置
+
+**注意**：如果 AI IDE 找不到本仓库，请提供 URL：
+```
+https://github.com/MackDing/openclaw-installer-skill
+```
 
 ### 方式 B：手动执行 (Manual)
 
@@ -58,7 +78,7 @@ OpenClaw 通过 Telegram 机器人与你进行交互，你需要提前获取以�
 
 1. **克隆本仓库：**
    ```bash
-   git clone https://github.com/YourUsername/openclaw-installer-skill.git
+   git clone https://github.com/MackDing/openclaw-installer-skill.git
    cd openclaw-installer-skill
    ```
 
@@ -162,9 +182,10 @@ OpenClaw 通过 Telegram 机器人与你进行交互，你需要提前获取以�
 
 ## 📚 相关资源
 
+* **本仓库**: https://github.com/MackDing/openclaw-installer-skill
 * **OpenClaw 官方文档**: https://docs.openclaw.ai/
 * **OpenClaw 官网**: https://openclaw.ai/
-* **GitHub 仓库**: https://github.com/openclaw/openclaw
+* **OpenClaw GitHub**: https://github.com/openclaw/openclaw
 
 ---
 
