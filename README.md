@@ -12,7 +12,9 @@
 
 如果你正在使用 **Cursor、Trae 或 Windsurf**，直接复制下面这句话发给 AI：
 
-> **"Use the openclaw-source-builder skill to install OpenClaw. My network proxy is ready."**
+> **"Use the openclaw-source-builder skill from 
+https://github.com/MackDing/openclaw-installer-skill 
+to install OpenClaw. My network proxy is ready."**
 
 AI 会自动找到本仓库，读取 `SKILL.md`，并执行安装脚本。
 
