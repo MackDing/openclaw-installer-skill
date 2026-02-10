@@ -183,6 +183,7 @@ https://github.com/MackDing/openclaw-installer-skill
 ---
 
 ## 📚 相关资源
+<img src="https://github.com/user-attachments/assets/bc652120-923c-47f4-b562-0a46de2d0756" width="300" alt="WeChat QR Code">
 
 * **本仓库**: https://github.com/MackDing/openclaw-installer-skill
 * **OpenClaw 官方文档**: https://docs.openclaw.ai/
